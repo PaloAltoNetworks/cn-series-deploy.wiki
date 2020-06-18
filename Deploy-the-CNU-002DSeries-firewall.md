@@ -1,13 +1,6 @@
-CN-Series Deployment
-===
+The `/cn-series` folder of this repository contains Terraform plan files used to deploy the CN-Series Firewall application to an existing Kubernetes cluster. The plan leverage the Terraform [Helm provider](https://www.terraform.io/docs/providers/helm/index.html) to deploy the `cn-series` Helm chart which may be found at [https://github.com/PaloAltoNetworks/cn-series-helm](https://github.com/PaloAltoNetworks/cn-series-helm).
 
-Overview
----
-This Terraform plan leverages the Helm provider to deploy the CN-Series application to a Kubernetes cluster.
-
-Steps
----
-
+## Steps
 1. Deploy the CN-Series microservices using Terraform and Helm.
 
     1. Create a `terraform.tfvars` file and add the following variables and their associated values.
