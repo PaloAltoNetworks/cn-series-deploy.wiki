@@ -53,4 +53,4 @@ There are specific requirements regarding cluster node sizing and supported CNIs
         kube-system   pan-ngfw-ds-rcmmj                    1/1     Running   0          26m
         ```
 
-2. You are now ready to [[Configure the Kubernetes plugin| Configure the Kubernetes plugin]] on Panorama.
+2. You are now ready to [[configure the Kubernetes plugin| Configure the Kubernetes plugin]] on Panorama.
