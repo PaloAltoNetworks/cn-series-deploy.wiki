@@ -44,4 +44,4 @@ ip-192-168-42-180.us-west-2.compute.internal   Ready    <none>   42m   v1.14.9
 ip-192-168-67-38.us-west-2.compute.internal    Ready    <none>   42m   v1.14.9
 ```
 
-8. You are now ready to [[Deploy the CN‐Series Firewall | Deploy the CN‐Series Firewall]].
+8. You are now ready to [[deploy the CN‐Series Firewall | Deploy the CN‐Series Firewall]].
