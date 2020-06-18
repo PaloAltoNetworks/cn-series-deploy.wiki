@@ -1,6 +1,3 @@
-Requirements
-===
-
 * Panorama
   * [Panorama](https://www.paloaltonetworks.com/network-security/panorama) 10.0.0 or newer
   * Kubernetes plugin for Panorama version 1.0.0 or newer
