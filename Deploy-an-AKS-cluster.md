@@ -47,4 +47,4 @@ aks-default-50806154-vmss000000   Ready    agent   22m   v1.14.8
 aks-default-50806154-vmss000001   Ready    agent   22m   v1.14.8
 ```
 
-8. You are now ready to [[Deploy the CN‐Series Firewall | Deploy the CN‐Series Firewall]].
+8. You are now ready to [[deploy the CN‐Series Firewall | Deploy the CN‐Series Firewall]].
