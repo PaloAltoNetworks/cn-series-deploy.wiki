@@ -47,9 +47,4 @@ aks-default-50806154-vmss000000   Ready    agent   22m   v1.14.8
 aks-default-50806154-vmss000001   Ready    agent   22m   v1.14.8
 ```
 
-8. You may now proceed to deploy the CN-Series firewall.
-
-References
----
-* [Getting Started with the Google Provider](https://www.terraform.io/docs/providers/google/guides/getting_started.html)
-* [Using GKE with Terraform}(https://www.terraform.io/docs/providers/google/guides/using_gke_with_terraform.html)
+8. You are now ready to [[Deploy the CN‐Series Firewall | Deploy the CN‐Series Firewall]].
