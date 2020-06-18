@@ -1,6 +1,6 @@
 This Terraform plan deploys a Kubernetes cluster in Google Kubernetes Engine (GKE).
 
-###Steps
+### Steps
 1. Define and configure the GCP project.
    
     1. Log into Google Cloud Platform using its CLI interface.
