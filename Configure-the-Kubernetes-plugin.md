@@ -20,4 +20,4 @@ The following steps are needed to complete the integration of the Panorama with 
 
     6. Confirm API connectivity and MP container registrations by clicking on the Detailed Status and Cluster MPs within the Monitoring Definition.
 
-2. You are now ready to deploy your microservices application and protect it with the CN-Series Firewall.
+2. You are now ready to [[Deploy a sample application|Deploy a sample application]] and protect it with the CN-Series Firewall.
