@@ -1,4 +1,6 @@
-The `/cn-series` folder of this repository contains Terraform plan files used to deploy the CN-Series Firewall application to an existing Kubernetes cluster. The plan leverage the Terraform [Helm provider](https://www.terraform.io/docs/providers/helm/index.html) to deploy the `cn-series` Helm chart which may be found at [https://github.com/PaloAltoNetworks/cn-series-helm](https://github.com/PaloAltoNetworks/cn-series-helm).
+The `/cn-series` folder of this repository contains Terraform plan files used to deploy the CN-Series Firewall application to an existing Kubernetes cluster. The plan leverage the Terraform [Helm provider](https://www.terraform.io/docs/providers/helm/index.html) to deploy the `cn-series` Helm chart which may be found [here](https://github.com/PaloAltoNetworks/cn-series-helm).
+
+There are specific requirements regarding cluster node sizing and supported CNIs when deploying the CN-Series Firewall.  There are Terraform plans in this repository for deploying [[GKE|Deploy a GKE cluster]], [[EKS|Deploy an EKS cluster]], and [[AKS|Deploy an AKS cluster]] clusters that meet these requirements.
 
 ## Steps
 1. Deploy the CN-Series microservices using Terraform and Helm.
