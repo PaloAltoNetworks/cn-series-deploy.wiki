@@ -38,8 +38,6 @@ This Terraform plan deploys a Kubernetes cluster in Google Kubernetes Engine (GK
         $ gcloud services enable container.googleapis.com
         Operation "operations/acf.c1e67633-3438-43a0-8929-61669cc6f6b3" finished successfully.
         ```
-
-
 2. Deploy the cluster using Terraform
    1. Create a `terraform.tfvars` file and add the following variables and their associated values.
         ```
