@@ -84,4 +84,4 @@ Steps
         gke-cnseries-testing-cnseries-testing-d320cbc7-rtm2   Ready    <none>   7m51s   v1.14.10-gke.36
         ```
 
-4. You may now proceed to deploy the CN-Series firewall.
+4. You are now ready to [[Deploy the CN-Series Firewall|Deploy the CN-Series Firewall]].
