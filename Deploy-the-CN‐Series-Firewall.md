@@ -71,4 +71,4 @@ There are specific requirements regarding cluster node sizing and supported CNIs
 
     6. Confirm API connectivity and MP container registrations by clicking on the Detailed Status and Cluster MPs within the Monitoring Definition.
 
-3. You are now ready to deploy your microservices application.
+3. You are now ready to deploy your microservices application and protect it with the CN-Series Firewall.
