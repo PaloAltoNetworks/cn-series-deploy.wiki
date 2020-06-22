@@ -1,6 +1,6 @@
 The `/sample-application` folder of this repository contains a Kubernetes manifest file called `guestbook.yml`.  This file will be used to deploy a simple PHP guestbook web application that utilizes a Redis backend.
 
-### Steps
+### Usage
 
 1. Deploy the guestbook application.
 
