@@ -1,4 +1,4 @@
-The `/AKS` folder contains a Terraform plan that deploys a Kubernetes cluster in Microsoft's Azure Kubernetes Service (AKS).  This cluster meets the minimum requirements to support a CN-Series Next-Generation Firewall and will span across multiple availability zones for maximum redundancy and scalability.
+The `/aks` folder contains a Terraform plan that deploys a Kubernetes cluster in Microsoft's Azure Kubernetes Service (AKS).  This cluster meets the minimum requirements to support a CN-Series Next-Generation Firewall and will span across multiple availability zones for maximum redundancy and scalability.
 
 ![multiple zone cluster](https://docs.microsoft.com/en-us/azure/aks/media/availability-zones/aks-availability-zones.png)
 
