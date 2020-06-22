@@ -2,6 +2,7 @@ In order to get started, you will need to clone this repository and ensure that 
 
 ```
 $ git clone https://github.com/PaloAltoNetworks/cn-series-deploy.git
+$ cd cn-series-deploy
 ```
 
 ### Requirements
