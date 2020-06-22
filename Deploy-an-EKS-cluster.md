@@ -1,5 +1,7 @@
 This Terraform plan deploys a Kubernetes cluster in Amazon's Elastic Kubernetes Service (EKS).
 
+![multi az cluster](https://d1.awsstatic.com/partner-network/QuickStart/datasheets/amazon-eks-on-aws-architecture-diagram.7fdf06380021e6dc7c622d298d99e3c1154163bc.png)
+
 ### Steps
 1. Configure the AWS CLI with your credentials.
 ```bash
