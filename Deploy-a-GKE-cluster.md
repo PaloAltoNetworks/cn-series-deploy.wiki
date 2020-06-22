@@ -1,6 +1,8 @@
-This Terraform plan deploys a Kubernetes cluster in Google Kubernetes Engine (GKE).
+This Terraform plan deploys a Kubernetes cluster in Google Kubernetes Engine (GKE) that meets the minimum requirements to support a CN-Series Next-Generation Firewall. The cluster will deploy regionally to span across multiple availability zones for maximum redundancy and scalability.
 
-### Steps
+![regional cluster](https://user-images.githubusercontent.com/18049790/43613876-8030e2b0-96f4-11e8-9303-42f1f4ef7405.png)
+
+### Usage
 1. Define and configure the GCP project.
    
     1. Log into Google Cloud Platform using its CLI interface.
