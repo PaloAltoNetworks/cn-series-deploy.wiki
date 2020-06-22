@@ -2,7 +2,7 @@ The `/cn-series` folder of this repository contains Terraform plan files used to
 
 There are specific requirements regarding cluster node sizing and supported CNIs when deploying the CN-Series Firewall.  There are Terraform plans in this repository for deploying [[GKE|Deploy a GKE cluster]], [[EKS|Deploy an EKS cluster]], and [[AKS|Deploy an AKS cluster]] clusters that meet these requirements.
 
-## Steps
+## Usage
 1. Deploy the CN-Series Firewall using Terraform.
 
     1. Create a `terraform.tfvars` file and add the following variables and their associated values.
