@@ -1,8 +1,8 @@
-This Terraform plan deploys a Kubernetes cluster in Amazon's Elastic Kubernetes Service (EKS).
+This Terraform plan deploys a Kubernetes cluster in Amazon's Elastic Kubernetes Service (EKS) that meets the minimum requirements to support a CN-Series Next-Generation Firewall. The cluster will span multiple availability zones for maximum redundancy and scalability.
 
 ![multi az cluster](https://d1.awsstatic.com/partner-network/QuickStart/datasheets/amazon-eks-on-aws-architecture-diagram.7fdf06380021e6dc7c622d298d99e3c1154163bc.png)
 
-### Steps
+### Usage
 1. Configure the AWS CLI with your credentials.
 ```bash
 $ aws configure
