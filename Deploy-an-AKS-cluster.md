@@ -3,9 +3,11 @@ Azure Kubernetes Service
 
 Overview
 ---
-This Terraform plan deploys a Kubernetes cluster in Microsoft's Azure Kubernetes Service (AKS).
+This Terraform plan deploys a Kubernetes cluster in Microsoft's Azure Kubernetes Service (AKS) that meets the minimum requirements to support a CN-Series Next-Generation Firewall.  The cluster will span multiple availability zones for maximum redundancy and scalability.
 
-Steps
+![multiple zone cluster](https://docs.microsoft.com/en-us/azure/aks/media/availability-zones/aks-availability-zones.png)
+
+Usage
 ---
 
 1. Log into Azure using its CLI interface.
