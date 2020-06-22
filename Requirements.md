@@ -10,4 +10,3 @@ The following are required to deploy the Terraform plans found in this repositor
   * [Google Cloud SDK](https://cloud.google.com/sdk)
   * [AWS Command Line Interface](https://aws.amazon.com/cli/)
   * [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest)
-  * [OpenShift CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest)
