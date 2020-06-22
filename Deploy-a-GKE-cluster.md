@@ -1,4 +1,4 @@
-This Terraform plan deploys a Kubernetes cluster in Google Kubernetes Engine (GKE) that meets the minimum requirements to support a CN-Series Next-Generation Firewall. The cluster will deploy regionally to span across multiple availability zones for maximum redundancy and scalability.
+The `/gke` folder contains a Terraform plan that deploys a Kubernetes cluster in Google Kubernetes Engine (GKE). This cluster meets the minimum requirements to support a CN-Series Next-Generation Firewall and will deploy regionally to span across multiple availability zones for maximum redundancy and scalability.
 
 ![regional cluster](https://user-images.githubusercontent.com/18049790/43613876-8030e2b0-96f4-11e8-9303-42f1f4ef7405.png)
 
