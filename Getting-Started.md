@@ -1,3 +1,11 @@
+In order to get started, you will need to clone this repository and ensure that the Panorama and client software requirements have been addressed.
+
+```
+$ git clone https://github.com/PaloAltoNetworks/cn-series-deploy.git
+```
+
+### Requirements
+
 The following are required to deploy the Terraform plans found in this repository:
 
 * Panorama
