@@ -13,15 +13,6 @@ There are specific requirements regarding cluster node sizing and supported CNIs
         panorama_device_group = ""         # Panorama device group
         panorama_template_stack = ""       # Panorama template stack
         panorama_collector_group = ""      # Panorama log collector group
-        k8s_cni_image = ""                 # CNI container image
-        k8s_cni_version = ""               # CNI container image version tag
-        k8s_mp_init_image = ""             # MP init container image
-        k8s_mp_init_version = ""           # MP init container image version tag
-        k8s_mp_image = ""                  # MP container image
-        k8s_mp_image_version = ""          # MP container image version tag
-        k8s_mp_cpu = ""                    # MP container CPU limit
-        k8s_dp_image = ""                  # DP container image
-        k8s_dp_image_version = ""          # DP container image version tag
         k8s_dp_cpu = ""                    # DP container CPU limit
         ```
 
