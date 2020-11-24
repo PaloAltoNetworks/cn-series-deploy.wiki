@@ -35,11 +35,6 @@ The `/gke` folder contains a Terraform plan that deploys a Kubernetes cluster in
         projectId: cnseries-deployment
         ```
 
-    4. Enable the Kubernetes Engine API for your project (this takes a few minutes to complete).
-        ```
-        $ gcloud services enable container.googleapis.com
-        Operation "operations/acf.c1e67633-3438-43a0-8929-61669cc6f6b3" finished successfully.
-        ```
 2. Deploy the cluster using Terraform
    1. Create a `terraform.tfvars` file and add the following variables and their associated values.
         ```
