@@ -14,8 +14,8 @@ Default output format [None]: ENTER
 
 2. Create a `terraform.tfvars` file and add the following variables and their associated values.
 ```bash
-location = ""                           # The AWS region
-ssh_key = ""                            # The contents of your SSH public key
+location     = ""                            # The AWS region
+ssh_key_name = ""                            # The contents of your SSH public key
 ```
 
 3. Initialize the Terraform providers.
